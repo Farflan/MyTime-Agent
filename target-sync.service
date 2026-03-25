@@ -1,0 +1,6 @@
+[Unit]
+Description=Target Schedule — daily sync from MyTime
+
+[Service]
+Type=oneshot
+ExecStart=%h/target-agent/venv/bin/python %h/target-agent/target.py sync

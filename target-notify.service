@@ -1,0 +1,9 @@
+# ── Notification service (~/.config/systemd/user/target-notify.service) ──────
+# Runs the notifier every 10 minutes to fire pre-shift alerts.
+
+[Unit]
+Description=Target Schedule — shift notification check
+
+[Service]
+Type=oneshot
+ExecStart=%h/target-agent/venv/bin/python %h/target-agent/target.py notify

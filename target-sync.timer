@@ -1,0 +1,9 @@
+[Unit]
+Description=Target Schedule — sync daily at 8 AM
+
+[Timer]
+OnCalendar=*-*-* 08:00:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target
